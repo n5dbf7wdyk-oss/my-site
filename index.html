@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Мой первый сайт</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      text-align: center;
+      background: #f2f2f2;
+      margin: 0;
+      padding: 50px;
+    }
+
+    h1 {
+      color: #333;
+    }
+
+    p {
+      font-size: 18px;
+      color: #555;
+    }
+
+    button {
+      padding: 10px 20px;
+      font-size: 18px;
+      background: blue;
+      color: white;
+      border: none;
+      border-radius: 8px;
+      cursor: pointer;
+      transition: background 0.3s;
+      margin-top: 20px;
+    }
+
+    button:hover {
+      background: darkblue;
+    }
+  </style>
+</head>
+
+<body>
+  <h1>Привет! 👋</h1>
+  <p>Это мой первый сайт.</p>
+  
+  <!-- Новое сообщение -->
+  <p>Даша, не грусти. Завтра поболтаем. Ты чудо 💖</p>
+
+  <button onclick="buttonClicked()">Нажми меня</button>
+
+  <script>
+    function buttonClicked() {
+      alert('Вы нажали на кнопку!');
+    }
+  </script>
+</body>
+</html>
